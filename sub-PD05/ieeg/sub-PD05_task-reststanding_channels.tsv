@@ -1,0 +1,18 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	status	status_description	description
+L0	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L0, monopolar (amplifier common reference); release type LFP_MOL
+L1	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L1, monopolar (amplifier common reference); release type LFP_MOL
+L2	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L2, monopolar (amplifier common reference); release type LFP_MOL
+L3	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L3, monopolar (amplifier common reference); release type LFP_MOL
+R0	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R0, monopolar (amplifier common reference); release type LFP_MOR
+R1	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R1, monopolar (amplifier common reference); release type LFP_MOR
+R2	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R2, monopolar (amplifier common reference); release type LFP_MOR
+R3	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R3, monopolar (amplifier common reference); release type LFP_MOR
+L01	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, ~ L0 - L1 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type LFP_BI
+L12	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, ~ L1 - L2 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type LFP_BI
+L23	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, ~ L2 - L3 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type LFP_BI
+L02	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, ~ L0 - L2 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type NA
+R01	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors, ~ R0 - R1 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type LFP_BI
+R12	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors, ~ R1 - R2 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type LFP_BI
+R23	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors, ~ R2 - R3 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type LFP_BI
+R02	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors, ~ R0 - R2 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type NA
+acc	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	accelerometer channel 'acc' (release type NA); the paper describes a triaxial trunk accelerometer over the upper thoracic spine; units not stated

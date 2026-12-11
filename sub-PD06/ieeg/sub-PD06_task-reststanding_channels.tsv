@@ -1,0 +1,19 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	status	status_description	description
+L0	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L0, monopolar (amplifier common reference); release type LFP_MOL
+L1	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L1, monopolar (amplifier common reference); release type LFP_MOL
+L2	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L2, monopolar (amplifier common reference); release type LFP_MOL
+L3	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L3, monopolar (amplifier common reference); release type LFP_MOL
+C3	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode C3 (10-20 position), monopolar (amplifier common reference); release type EEG
+C4	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode C4 (10-20 position), monopolar (amplifier common reference); release type EEG
+Fz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode Fz (10-20 position), monopolar (amplifier common reference); release type EEG
+Cz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode Cz (10-20 position), monopolar (amplifier common reference); release type EEG
+Ac1	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	accelerometer channel 'Ac1' (release type NA); the paper describes a triaxial trunk accelerometer over the upper thoracic spine; units not stated
+Ac2	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	accelerometer channel 'Ac2' (release type NA); the paper describes a triaxial trunk accelerometer over the upper thoracic spine; units not stated
+Ac3	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	accelerometer channel 'Ac3' (release type NA); the paper describes a triaxial trunk accelerometer over the upper thoracic spine; units not stated
+L01	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, ~ L0 - L1 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type LFP_BI
+L12	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, ~ L1 - L2 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type LFP_BI
+L23	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, ~ L2 - L3 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type LFP_BI
+C3C4	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG, bipolar derivation computed by the authors, ~ C3 - C4 (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type NA
+CzFz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG, bipolar derivation computed by the authors, ~ Fz - Cz (max deviation 0.1, i.e. at the quantisation of the monopolar channels); release type EEG_BI
+ACC	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	accelerometer channel 'ACC' (release type NA); the paper describes a triaxial trunk accelerometer over the upper thoracic spine; units not stated
+ACC_DCrem	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	accelerometer channel 'ACC_DCrem' (release type NA); the paper describes a triaxial trunk accelerometer over the upper thoracic spine; units not stated

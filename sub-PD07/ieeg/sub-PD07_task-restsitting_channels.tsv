@@ -1,0 +1,21 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	status	status_description	description
+R1	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R1, monopolar (amplifier common reference); release type LFP_MOR
+R2	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R2, monopolar (amplifier common reference); release type LFP_MOR
+R3	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R3, monopolar (amplifier common reference); release type LFP_MOR
+R4	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R4, monopolar (amplifier common reference); release type LFP_MOR
+L1	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L1, monopolar (amplifier common reference); release type LFP_MOL
+L2	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L2, monopolar (amplifier common reference); release type LFP_MOL
+L3	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L3, monopolar (amplifier common reference); release type LFP_MOL
+L4	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L4, monopolar (amplifier common reference); release type LFP_MOL
+Fz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode Fz (10-20 position), monopolar (amplifier common reference); release type EEG
+Cz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode Cz (10-20 position), monopolar (amplifier common reference); release type EEG
+A1	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode A1 (10-20 position), monopolar (amplifier common reference); release type NA
+A2	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode A2 (10-20 position), monopolar (amplifier common reference); release type NA
+Mi1	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	release channel 'Mi1' (release type NA); not described in Description.txt or the paper
+L01	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, = L1 - L2 (exact); release type LFP_BI
+L12	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, = L2 - L3 (exact); release type LFP_BI
+L23	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, = L3 - L4 (exact); release type LFP_BI
+R01	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors, = R1 - R2 (exact); release type LFP_BI
+R12	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors, = R2 - R3 (exact); release type LFP_BI
+R23	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors, = R3 - R4 (exact); release type LFP_BI
+CzFz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG, bipolar derivation computed by the authors, = Cz - Fz (exact); release type EEG_BI

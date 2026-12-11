@@ -1,0 +1,3 @@
+filename	acq_time	release_protocol	line50_suppressed	sourcedata_file
+ieeg/sub-MSA04_task-restsitting_ieeg.vhdr	n/a	RestSitting	no	sourcedata/bndu/RawData/MSA04/MSA04_restsitting.mat
+ieeg/sub-MSA04_task-stepsitting_ieeg.vhdr	n/a	StepSitting	no	sourcedata/bndu/RawData/MSA04/MSA04_stepsitting.mat

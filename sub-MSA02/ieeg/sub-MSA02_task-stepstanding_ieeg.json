@@ -1,0 +1,40 @@
+{
+  "TaskName": "stepstanding",
+  "TaskDescription": "Stepping on the spot while standing, on two pressure sensor plates (Biometrics), guided by a walking cartoon man with a metronome sound at each heel strike; one cycle lasts 2 s (Description.txt; He et al. 2021).",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "LineNoiseSuppression": {
+      "Description": "The released signals show a dip at 50 Hz (median 49-51 Hz / neighbouring-band power ratio 0.08 over the monopolar channels), so a 50 Hz notch/band-stop was applied before release; the filter is not documented."
+    },
+    "Rereferencing": {
+      "Description": "bipolar channels computed by the authors (see channels.tsv)"
+    }
+  },
+  "HardwareFilters": {
+    "AnalogLowPass": {
+      "CutoffHz": 4800,
+      "Description": "first-order low-pass, -3 dB at 4.8 kHz (TMSi Porti; He et al. 2021)"
+    },
+    "DigitalSinc3": {
+      "CutoffHz": 553,
+      "Description": "digital sinc3 filter in the amplifier (He et al. 2021)"
+    }
+  },
+  "Manufacturer": "TMS International",
+  "ManufacturersModelName": "Porti",
+  "iEEGReference": "monopolar LFP and EEG recorded against the amplifier common reference ('common reference rejection', He et al. 2021); bipolar channels computed by the authors",
+  "iEEGGround": "chest or wrist (He et al. 2021)",
+  "ElectrodeManufacturer": "Abbott (St. Jude Medical)",
+  "ElectrodeManufacturersModelName": "Infinity directional, 1.5 mm spacing",
+  "iEEGPlacementScheme": "pedunculopontine nucleus (PPN) DBS lead(s), externalised 3-7 days after implantation; placement confirmed by fusion of preoperative MRI and postoperative CT (He et al. 2021)",
+  "RecordingType": "continuous",
+  "RecordingDuration": 295.7905,
+  "DBSChannelCount": 22,
+  "EEGChannelCount": 9,
+  "MiscChannelCount": 3,
+  "TriggerChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "ElectricalStimulation": false
+}

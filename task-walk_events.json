@@ -1,0 +1,35 @@
+{
+  "trial_type": {
+    "Description": "Event type, from Marker.Marks(:,1) / MarkerWalk.Marks(:,1) of the release",
+    "Levels": {
+      "block_start": "Marks(:,1) = 0: start of a stepping/walking block (Description.txt)",
+      "block_end": "Marks(:,1) = 1: end of a stepping/walking block (Description.txt)",
+      "walk_cycle": "Marks(:,1) = 16: a consistent walk phase (one per walk cycle; Description.txt, MarkerWalk)",
+      "stand_marker": "time listed in Marker.timeStand (only in sub-PD03 task-walk; standing periods used by the authors as rest standing)",
+      "marker_code_66": "Marks(:,1) = 66 as released; this code is not documented in Description.txt",
+      "marker_code_68": "Marks(:,1) = 68 as released; this code is not documented in Description.txt",
+      "marker_code_82": "Marks(:,1) = 82 as released; this code is not documented in Description.txt",
+      "marker_code_83": "Marks(:,1) = 83 as released; this code is not documented in Description.txt",
+      "marker_code_84": "Marks(:,1) = 84 as released; this code is not documented in Description.txt",
+      "marker_code_87": "Marks(:,1) = 87 as released; this code is not documented in Description.txt"
+    }
+  },
+  "sample": {
+    "Description": "round(onset x 2048), 0-based"
+  },
+  "marker_set": {
+    "Description": "release struct the event comes from (Marker, MarkerWalk or Marker.timeStand); 'Marker=MarkerWalk' = the event is in both structs with identical time and codes (sub-PD01 task-walk, where MarkerWalk is an exact copy of Marker), listed once"
+  },
+  "value": {
+    "Description": "Marks(:,1) as released; other codes appear as trial_type marker_code_<value> and are not documented"
+  },
+  "mark2": {
+    "Description": "Marks(:,2) as released (undocumented)"
+  },
+  "mark3": {
+    "Description": "Marks(:,3) as released (undocumented)"
+  },
+  "mark4": {
+    "Description": "Marks(:,4) as released (undocumented)"
+  }
+}

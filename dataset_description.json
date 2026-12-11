@@ -1,0 +1,54 @@
+{
+  "Name": "LFPs and EEGs from patients with Parkinson's disease or multiple system atrophy during gait",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-SA-4.0",
+  "Authors": [
+    "Shenghong He",
+    "Huiling Tan"
+  ],
+  "Acknowledgements": "Data collected and shared by the MRC Brain Network Dynamics Unit, University of Oxford (Tan group). Paper co-authors: Alceste Deli, Petra Fischer, Christoph Wiest, Yongzhi Huang, Sean Martin, Saed Khawaldeh, Tipu Z. Aziz, Alexander L. Green, Peter Brown.",
+  "HowToAcknowledge": "Cite the dataset (He S, Tan H. LFPs and EEGs from patients with Parkinson's disease or multiple system atrophy during gait. University of Oxford, 2024. doi:10.60964/bndu-w6mx-gv64) and He S, Deli A, Fischer P, Wiest C, Huang Y, Martin S, Khawaldeh S, Aziz TZ, Green AL, Brown P, Tan H (2021). Gait-Phase Modulates Alpha and Beta Oscillations in the Pedunculopontine Nucleus. J Neurosci 41(40):8390-8402. doi:10.1523/JNEUROSCI.0770-21.2021.",
+  "Funding": [
+    "Medical Research Council (MR/P012272/1, MC_UU_00003/2)",
+    "Rosetrees Trust",
+    "National Institute for Health Research Oxford Biomedical Research Centre"
+  ],
+  "EthicsApprovals": [
+    "Approved by the local ethics committees of the University of Oxford Hospitals or University College London Hospitals NHS Foundation Trust; written informed consent (He et al. 2021)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.60964/bndu-w6mx-gv64",
+    "https://doi.org/10.1523/JNEUROSCI.0770-21.2021",
+    "https://data.mrc.ox.ac.uk/data-set/lfps-and-eegs-patients-parkinsons-disease-or-multiple-system-atrophy-during-gait"
+  ],
+  "Keywords": [
+    "pedunculopontine nucleus",
+    "local field potential",
+    "EEG",
+    "gait",
+    "stepping",
+    "Parkinson's disease",
+    "multiple system atrophy",
+    "deep brain stimulation",
+    "freezing of gait"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mrc.ox.ac.uk/data-set/lfps-and-eegs-patients-parkinsons-disease-or-multiple-system-atrophy-during-gait",
+      "DOI": "10.60964/bndu-w6mx-gv64",
+      "Version": "2024 release (Data_Code_PPN_JNeurosci_2021.zip)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' export",
+      "Description": "TMSi Porti recordings at 2048 Hz exported to MATLAB with author-computed bipolar LFP/EEG channels; in 13 of 26 recordings the 50 Hz line is suppressed (undocumented filter)."
+    },
+    {
+      "Name": "b3w12_convert_ppn.py",
+      "Description": "Repackaging to BrainVision float32 with values unchanged; events from Marker/MarkerWalk; release file names replaced by patient code + task; code in code/."
+    }
+  ],
+  "Version": "1.0.0"
+}

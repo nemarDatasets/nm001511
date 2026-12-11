@@ -1,0 +1,36 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	status	status_description	description
+L0	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L0, monopolar (amplifier common reference); release type LFP_MOL
+L1	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L1, monopolar (amplifier common reference); release type LFP_MOL
+L2	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L2, monopolar (amplifier common reference); release type LFP_MOL
+L3	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L3, monopolar (amplifier common reference); release type LFP_MOL
+L4	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L4, monopolar (amplifier common reference); release type LFP_MOL
+L5	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L5, monopolar (amplifier common reference); release type LFP_MOL
+L6	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L6, monopolar (amplifier common reference); release type LFP_MOL
+L7	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L7, monopolar (amplifier common reference); release type LFP_MOL
+R0	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R0, monopolar (amplifier common reference); release type LFP_MOR
+R1	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R1, monopolar (amplifier common reference); release type LFP_MOR
+R2	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R2, monopolar (amplifier common reference); release type LFP_MOR
+R3	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R3, monopolar (amplifier common reference); release type LFP_MOR
+R4	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R4, monopolar (amplifier common reference); release type LFP_MOR
+R5	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R5, monopolar (amplifier common reference); release type LFP_MOR
+R6	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R6, monopolar (amplifier common reference); release type LFP_MOR
+R7	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R7, monopolar (amplifier common reference); release type LFP_MOR
+Cz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode Cz (10-20 position), monopolar (amplifier common reference); release type EEG
+Fz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode Fz (10-20 position), monopolar (amplifier common reference); release type EEG
+C3	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode C3 (10-20 position), monopolar (amplifier common reference); release type EEG
+C4	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode C4 (10-20 position), monopolar (amplifier common reference); release type EEG
+Pz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode Pz (10-20 position), monopolar (amplifier common reference); release type EEG
+Oz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode Oz (10-20 position), monopolar (amplifier common reference); release type EEG
+LLeg	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	release channel 'LLeg' (release type NA); not described in Description.txt or the paper
+RLeg	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	release channel 'RLeg' (release type NA); not described in Description.txt or the paper
+FrcL	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	stepping force, left foot pressure sensor plate (Biometrics); release type FRC; units not stated
+FrcR	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	stepping force, right foot pressure sensor plate (Biometrics); release type FRC; units not stated
+Ligh	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	release channel 'Ligh' (light sensor label; release type NA); not described in Description.txt
+Ligh_2	MISC	n/a	n/a	n/a	2048.0	n/a	good	duplicate release label 'Ligh' renamed to 'Ligh_2'	release channel 'Ligh_2' (release type NA); not described in Description.txt or the paper
+L01	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors; closest released pair L0 - L1 differs by up to 8.16e+03 (processed separately by the authors); release type LFP_BI
+L12	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors; closest released pair L2 - L1 differs by up to 2.98e+04 (processed separately by the authors); release type LFP_BI
+L23	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors; closest released pair L2 - L3 differs by up to 6.68e+03 (processed separately by the authors); release type LFP_BI
+R01	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors; closest released pair R0 - R1 differs by up to 3.95e+03 (processed separately by the authors); release type LFP_BI
+R12	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors; closest released pair R2 - R3 differs by up to 7.81e+03 (processed separately by the authors); release type LFP_BI
+R23	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors; closest released pair R2 - R3 differs by up to 2.87e+04 (processed separately by the authors); release type LFP_BI
+CzFz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG, bipolar derivation computed by the authors, = Cz - Fz (exact); release type EEG_BI

@@ -1,0 +1,22 @@
+{
+  "Description": "One row per recording of the subject",
+  "acq_time": {
+    "Description": "not released (n/a)"
+  },
+  "release_protocol": {
+    "Description": "protocol pointer file of the release that names this recording (RestSitting, RestStanding, StepSitting, StepStanding, Walk)"
+  },
+  "line50_suppressed": {
+    "Description": "yes if the released monopolar channels show a dip at 50 Hz (median 49-51 Hz / neighbouring-band power ratio < 0.6), i.e. an undocumented 50 Hz filter was applied before release",
+    "Levels": {
+      "yes": "50 Hz suppressed",
+      "no": "50 Hz line noise present"
+    }
+  },
+  "sourcedata_file": {
+    "Description": "renamed original release file of this recording (float64, header date day set to 01)"
+  },
+  "scale_note": {
+    "Description": "fix-20261019: 'x10_export_scale_units_na' marks sub-MSA03 task-restsitting, whose DBS/EEG values are about 10x those of the patient's other run (export scale; units left n/a); n/a otherwise. See README."
+  }
+}

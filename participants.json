@@ -1,0 +1,54 @@
+{
+  "Description": "Clinical details from He et al. 2021 Table 1",
+  "participant_id": {
+    "Description": "Release patient code (PD01-PD07, MSA01-MSA04), as in He et al. 2021 Table 1"
+  },
+  "diagnosis": {
+    "Description": "Diagnosis (release; Table 1). The MSA patients had been attributed to Parkinson's disease before the clinical MSA diagnosis."
+  },
+  "age": {
+    "Description": "Age (He et al. 2021 Table 1)",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Sex; all 11 patients are male (Description.txt; Table 1)",
+    "Levels": {
+      "M": "male"
+    }
+  },
+  "disease_duration": {
+    "Description": "Disease duration (Table 1)",
+    "Units": "year"
+  },
+  "dbs_lead": {
+    "Description": "DBS lead (Table 1: Met1 = Medtronic 3387, Met2 = Medtronic 3389, Abb = Abbott Infinity 1.5 mm)"
+  },
+  "updrs3_off": {
+    "Description": "UPDRS-III OFF medication, score/108 (Table 1; PD only)"
+  },
+  "updrs3_on": {
+    "Description": "UPDRS-III ON medication, score/108 (Table 1; PD only)"
+  },
+  "it27_30_off": {
+    "Description": "UPDRS-III items 27-30 (posture, gait, balance) OFF medication, score/16 (Table 1; PD only)"
+  },
+  "it27_30_on": {
+    "Description": "UPDRS-III items 27-30 ON medication, score/16 (Table 1; PD only)"
+  },
+  "umsars2": {
+    "Description": "UMSARS part II (Table 1; MSA only)"
+  },
+  "ledd": {
+    "Description": "Levodopa dose equivalent (Table 1; PD only)",
+    "Units": "mg/day"
+  },
+  "other_preop_medication": {
+    "Description": "Other preoperative medication (Table 1; MSA only)"
+  },
+  "surgery_site": {
+    "Description": "Where the patient was operated (Table 1 footnote: all in Oxford except PD01, London)"
+  },
+  "lead_sides_in_data": {
+    "Description": "Hemispheres with monopolar PPN channels in the released recordings (derived from channel labels)"
+  }
+}

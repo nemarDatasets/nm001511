@@ -1,0 +1,28 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	status	status_description	description
+L0	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L0, monopolar (amplifier common reference); release type LFP_MOL
+L1	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L1, monopolar (amplifier common reference); release type LFP_MOL
+L2	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L2, monopolar (amplifier common reference); release type LFP_MOL
+L3	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, contact L3, monopolar (amplifier common reference); release type LFP_MOL
+R0	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R0, monopolar (amplifier common reference); release type LFP_MOR
+R1	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R1, monopolar (amplifier common reference); release type LFP_MOR
+R2	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R2, monopolar (amplifier common reference); release type LFP_MOR
+R3	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, contact R3, monopolar (amplifier common reference); release type LFP_MOR
+C3	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode C3 (10-20 position), monopolar (amplifier common reference); release type EEG
+C4	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode C4 (10-20 position), monopolar (amplifier common reference); release type EEG
+Fz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode Fz (10-20 position), monopolar (amplifier common reference); release type EEG
+Cz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG electrode Cz (10-20 position), monopolar (amplifier common reference); release type EEG
+Ar	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	release channel 'Ar' (release type NA); not described in Description.txt or the paper
+TA1	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	release channel 'TA1' (release type NA); not described in Description.txt or the paper
+TA2	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	release channel 'TA2' (release type NA); not described in Description.txt or the paper
+GAST	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	release channel 'GAST' (release type NA); not described in Description.txt or the paper
+TRG	TRIG	n/a	n/a	n/a	2048.0	n/a	good	n/a	release channel 'TRG' (sync/trigger label; release type NA); not described in Description.txt
+Ac1	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	accelerometer channel 'Ac1' (release type NA); the paper describes a triaxial trunk accelerometer over the upper thoracic spine; units not stated
+Ac2	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	accelerometer channel 'Ac2' (release type NA); the paper describes a triaxial trunk accelerometer over the upper thoracic spine; units not stated
+Ac3	MISC	n/a	n/a	n/a	2048.0	n/a	good	n/a	accelerometer channel 'Ac3' (release type NA); the paper describes a triaxial trunk accelerometer over the upper thoracic spine; units not stated
+L01	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, = L0 - L1 (exact); release type LFP_BI
+L12	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, = L1 - L2 (exact); release type LFP_BI
+L23	DBS	µV	n/a	n/a	2048.0	left PPN	good	n/a	PPN LFP, left lead, bipolar derivation computed by the authors, = L2 - L3 (exact); release type LFP_BI
+R01	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors, = R0 - R1 (exact); release type LFP_BI
+R12	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors, = R1 - R2 (exact); release type LFP_BI
+R23	DBS	µV	n/a	n/a	2048.0	right PPN	good	n/a	PPN LFP, right lead, bipolar derivation computed by the authors, = R2 - R3 (exact); release type LFP_BI
+CzFz	EEG	µV	n/a	n/a	2048.0	scalp EEG	good	n/a	scalp EEG, bipolar derivation computed by the authors, = Cz - Fz (exact); release type EEG_BI

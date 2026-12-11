@@ -1,0 +1,9 @@
+onset	duration	trial_type	sample	marker_set	value	mark2	mark3	mark4
+11.621592	0.0	block_start	23801	Marker	0	0	0	0
+54.67749	0.0	block_end	111980	Marker	1	0	0	0
+86.881907	0.0	block_start	177934	Marker	0	0	0	0
+129.937805	0.0	block_end	266113	Marker	1	0	0	0
+166.132762	0.0	block_start	340240	Marker	0	0	0	0
+209.18866	0.0	block_end	428418	Marker	1	0	0	0
+231.381704	0.0	block_start	473870	Marker	0	0	0	0
+274.437602	0.0	block_end	562048	Marker	1	0	0	0

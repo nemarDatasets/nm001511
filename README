@@ -1,0 +1,120 @@
+# LFPs and EEGs from patients with Parkinson's disease or multiple system atrophy during gait
+
+## What this dataset is
+
+BIDS (derivative) iEEG dataset: LFPs and EEGs from patients with Parkinson's disease or multiple system atrophy during gait. This deposit contains 11 participant(s); 26 iEEG recording(s); task(s): restsitting, reststanding, stepsitting, stepstanding, walk. Source record: https://data.mrc.ox.ac.uk/data-set/lfps-and-eegs-patients-parkinsons-disease-or-multiple-system-atrophy-during-gait.
+Local field potentials (LFPs) from the pedunculopontine nucleus (PPN) with simultaneous scalp EEG, recorded from 7 patients
+with Parkinson's disease (PD01-PD07) and 4 patients with multiple system atrophy (MSA01-MSA04), all male, a few days after
+PPN DBS implantation while the leads were externalised (3-7 days), after overnight withdrawal of dopaminergic medication.
+Protocols: rest sitting (all), rest standing (PD), stepping in place while seated (MSA) and while standing (MSA01, MSA02),
+guided by a walking cartoon man with a metronome, and free walking (PD01, PD02). Stepping force (MSA) and trunk
+accelerometers (some PD) were recorded at the same time. The data were analysed in He et al. (2021), which found
+gait-phase-related modulation of PPN alpha and beta activity and PPN-cortical coherence in the alpha band.
+
+THIS IS A DERIVATIVE DATASET. Signals were recorded with a TMSi Porti amplifier at 2048 Hz (monopolar LFPs and EEG with the
+amplifier's common reference; ground on the chest or wrist; first-order low-pass at 4.8 kHz and sinc3 filter at 553 Hz in the
+amplifier). The released MATLAB matrices also contain bipolar LFP/EEG channels computed by the authors, and in 13 of the 26
+recordings the 50 Hz line is suppressed by an undocumented filter (scans.tsv `line50_suppressed`; ieeg.json SoftwareFilters).
+The values are repackaged unchanged.
+
+
+## Citation and contact
+
+Shenghong He, Huiling Tan. "LFPs and EEGs from patients with Parkinson's disease or multiple system atrophy during gait". https://data.mrc.ox.ac.uk/data-set/lfps-and-eegs-patients-parkinsons-disease-or-multiple-system-atrophy-during-gait. This deposit is a preserving BIDS structure BIDS conversion of that release.
+
+## Source
+- He S, Tan H. "LFPs and EEGs from patients with Parkinson's disease or multiple system atrophy during gait". University of
+  Oxford (MRC Brain Network Dynamics Unit data sharing platform), 2024. doi:10.60964/bndu-w6mx-gv64
+- He S, Deli A, Fischer P, Wiest C, Huang Y, Martin S, Khawaldeh S, Aziz TZ, Green AL, Brown P, Tan H (2021). Gait-Phase Modulates Alpha and Beta Oscillations in the Pedunculopontine Nucleus. J Neurosci 41(40):8390-8402. doi:10.1523/JNEUROSCI.0770-21.2021
+- Funding (DataCite record and paper): Medical Research Council (MR/P012272/1, MC_UU_00003/2), Rosetrees Trust, NIHR Oxford
+  Biomedical Research Centre.
+- Ethics (paper): approved by the local ethics committees of the University of Oxford Hospitals or University College London
+  Hospitals NHS Foundation Trust; written informed consent from all patients.
+
+## Licence
+CC BY-SA 4.0 (Cambium record page, its download form and the DataCite record). The release itself contains no licence file
+for the data (only third-party toolbox licences inside its code folder), and Description.txt states no other terms.
+
+## Contents
+- 11 patients, 26 recordings, 1.93 h at 2048 Hz. Each recording is one continuous matrix
+  (60-948 s; no NaN, no gaps; no discontinuity common to all channels).
+- Tasks: `restsitting`, `reststanding`, `stepsitting`, `stepstanding`, `walk`, assigned from the release's protocol pointer
+  files (RestSitting.txt etc.). Exception: for PD03 the release's RestStanding pointer names a recording from a walking session,
+  in which `Marker.timeStand` lists standing periods; it is stored as `sub-PD03_task-walk` (events `stand_marker`).
+- Channels (channels.tsv keeps the release labels and types):
+  - DBS: monopolar PPN contacts (release type LFP_MO*; e.g. L0-L3/R0-R3, or L0-L7/R0-R7 for the Abbott directional leads of
+    MSA01-MSA03, which the paper describes as joined to four levels) and the authors' bipolar channels (L01, L12, ...). For
+    each bipolar channel channels.tsv says whether it equals the difference of the released monopolar channels.
+  - EEG: monopolar scalp channels (Fz, F3, F4, Cz, C3, C4, Pz, Oz, PC3, PC4, A1, A2 depending on the patient; the paper reports no EEG for
+    PD07, but its files contain Fz, Cz, A1 and A2 channels, kept as released) and the authors' bipolar CzFz (plus C3C4 etc. in some files).
+  - MISC/TRIG: force plates, accelerometers, light-sensor, sync/trigger and other channels, with the release label. Channels the
+    release does not describe are marked so in channels.tsv.
+  - Units: neither Description.txt nor the paper states the units of the released values, so units are n/a. The neural
+    channels have standard deviations of a few to tens of units (likely µV from the TMSi/Spike2 export, not confirmed).
+  - One duplicate release label ('Ligh' twice in sub-MSA03 stepsitting) was renamed to 'Ligh_2'.
+- events.tsv (stepping and walking): `Marker.Marks(:,1)` = 0/1 block start/end, `MarkerWalk.Marks(:,1)` = 16 one consistent
+  walk phase per cycle (Description.txt). Other Marks codes and columns 2-4 are kept as released (`value`, `mark2-4`). Step
+  cycles are not marked: the authors derive them from zero crossings of the band-passed force signals (Description.txt).
+  In sub-PD01 task-walk the release's `MarkerWalk` struct duplicates `Marker` (every event has
+  the same time, to the microsecond, and the same codes); its events are listed once with `marker_set` =
+  `Marker=MarkerWalk` (until Oct 2026 every event of that file appeared twice). In
+  sub-PD02 task-walk the two structs differ (Marker 119, MarkerWalk 23 events, none identical) and both are kept.
+- Leg channels `GAST`, `TA1`, `TA2` (sub-PD02, sub-PD04) and `LLeg`, `RLeg` (sub-MSA03): the labels suggest
+  leg EMG or leg sensors, but Description.txt, the authors' analysis script (ppn_analysis_JNeurosci.m) and He et al. (2021)
+  do not mention EMG or these channels, and the release types them `NA`. They stay type MISC with units n/a.
+- electrodes.tsv: the monopolar PPN contacts, x, y, z = n/a, hemisphere, stated target and lead model. The authors did not
+  share the MRI/CT scans, so no coordinates exist in the release.
+- participants.tsv: age, sex, disease duration, lead, UPDRS-III and items 27-30 OFF/ON (PD), UMSARS-II and medication (MSA),
+  LEDD, and surgery site from He et al. (2021) Table 1.
+
+The 26 recording files (RawData/<patient>/<patient>_<task>.mat), their protocol pointer files and Description.txt. Changes:
+the release file names were replaced by patient code + task, because several contained patient names, initials or recording
+dates; the pointer files and the example file name in Description.txt were updated to match; the MAT header 'Created on' date
+(export date) has its day set to 01. The data bytes are unchanged (checked; SHA-256 in code/conversion_report.json).
+Not included: the authors' MATLAB code and toolboxes (the code refers to the original file names), the byte-identical
+duplicates in PreprocessedData&Code, and the analysis outputs there (PSDs, imaginary coherence, gait modulograms and
+permutation results, HMM states; about 26 GB). All of these are available from the Cambium record.
+
+## Privacy
+Patient names, initials and recording dates in the release's file names are not used anywhere in this dataset. The MAT
+headers' export dates keep year and month only. No other identifiers were found in the released variables.
+
+## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
+
+Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. Measured on 17 Oct 2026 (1 Hz high-pass, 60 s, 8 subjects): DBS 1.7-62, EEG 4.4-103 units (sub-MSA03 about 10x the others).
+
+## Units (updated 18 Oct 2026)
+
+
+## sub-MSA03 task-restsitting: values 10x the patient's other run (updated 19 Oct 2026)
+
+The DBS and EEG channels of `sub-MSA03_task-restsitting` keep units `n/a` (every other recording says µV since 18 Oct 2026).
+Its stored values are about 10x those of the same patient's other recording (`task-stepsitting`) and of every other patient:
+
+| measure (median over channels) | MSA03 restsitting | MSA03 stepsitting | MSA04 restsitting | MSA04 stepsitting |
+|---|---|---|---|---|
+| Spike2 int16 step of the monopolar channels | 0.6875 | 0.06875 | 0.06875 | 0.06875 |
+| noise floor ASD (300-600 Hz), DBS monopolar | 0.680 | 0.070 | 0.078 | 0.079 |
+| noise floor ASD (300-600 Hz), EEG monopolar | 0.599 | 0.067 | 0.061 | 0.065 |
+| beta (13-30 Hz) ASD, DBS monopolar | 3.18 | 0.34 | 0.41 | 0.38 |
+| beta (13-30 Hz) ASD, EEG monopolar | 6.35 | 0.73 | 0.73 | 0.61 |
+
+Every measure is 8.7-10x higher, including the amplifier noise floor and the A/D step, which physiology cannot change: the release
+file carries a x10 export scale (Spike2 channel scale) for this one recording. **Inferred, not stated in the release:** dividing
+these values by 10 most likely gives µV on the scale of the other recordings. The data were not rescaled and no unit is declared,
+because the release itself does not state the factor; the recording is marked `x10_export_scale_units_na` in the new `scale_note`
+column of `sub-MSA03/sub-MSA03_scans.tsv` and in its channels.tsv descriptions. MNE (`mne_bids.read_raw_bids`, `mne.io.read_raw_brainvision`) reads channels whose unit is `n/a` with scale 1 and labels them volts: `raw.get_data` returns the stored numbers unchanged, but plots, scalings and any µV conversion treat them as volts (a stored 20 is shown as 20 V = 2e7 µV). Factor: stored number = MNE value x 1 (not x 1e6). For this recording a
+stored value of 50 is therefore about 5 µV.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-SA-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: Approved by the local ethics committees of the University of Oxford Hospitals or University College London Hospitals NHS Foundation Trust; written informed consent (He et al. 2021).
+
+## At a glance
+
+- 11 participant(s); task(s): restsitting, reststanding, stepsitting, stepstanding, walk (conversion is preserving BIDS structure; details in Conversion below).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `derivative`) using Authors' export, b3w12_convert_ppn.py preserving BIDS structure. Sidecar sampling frequency: 2048.0 Hz.

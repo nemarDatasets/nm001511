@@ -1,0 +1,37 @@
+{
+  "TaskName": "restsitting",
+  "TaskDescription": "Rest while sitting comfortably and relaxed with eyes open for 2-3 min (Description.txt; He et al. 2021).",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "Rereferencing": {
+      "Description": "bipolar channels computed by the authors (see channels.tsv); no other filtering is documented (50 Hz line noise present, ratio 5.74)"
+    }
+  },
+  "HardwareFilters": {
+    "AnalogLowPass": {
+      "CutoffHz": 4800,
+      "Description": "first-order low-pass, -3 dB at 4.8 kHz (TMSi Porti; He et al. 2021)"
+    },
+    "DigitalSinc3": {
+      "CutoffHz": 553,
+      "Description": "digital sinc3 filter in the amplifier (He et al. 2021)"
+    }
+  },
+  "Manufacturer": "TMS International",
+  "ManufacturersModelName": "Porti",
+  "iEEGReference": "monopolar LFP and EEG recorded against the amplifier common reference ('common reference rejection', He et al. 2021); bipolar channels computed by the authors",
+  "iEEGGround": "chest or wrist (He et al. 2021)",
+  "ElectrodeManufacturer": "Abbott (St. Jude Medical)",
+  "ElectrodeManufacturersModelName": "Infinity directional, 1.5 mm spacing",
+  "iEEGPlacementScheme": "pedunculopontine nucleus (PPN) DBS lead(s), externalised 3-7 days after implantation; placement confirmed by fusion of preoperative MRI and postoperative CT (He et al. 2021)",
+  "RecordingType": "continuous",
+  "RecordingDuration": 197.0176,
+  "DBSChannelCount": 14,
+  "EEGChannelCount": 7,
+  "MiscChannelCount": 4,
+  "TriggerChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "ElectricalStimulation": false
+}

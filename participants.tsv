@@ -1,0 +1,12 @@
+participant_id	diagnosis	age	sex	disease_duration	dbs_lead	updrs3_off	updrs3_on	it27_30_off	it27_30_on	umsars2	ledd	other_preop_medication	surgery_site	lead_sides_in_data
+sub-MSA01	multiple system atrophy	74	M	2	Abbott (St. Jude Medical) Infinity directional, 1.5 mm spacing	n/a	n/a	n/a	n/a	16	n/a	Ropinirole: 14 mg once/d	Oxford	L+R
+sub-MSA02	multiple system atrophy	72	M	2	Abbott (St. Jude Medical) Infinity directional, 1.5 mm spacing	n/a	n/a	n/a	n/a	12	n/a	Co-beneldopa: 50/12.5 mg, two capsules 3 times/d	Oxford	L+R
+sub-MSA03	multiple system atrophy	71	M	2	Abbott (St. Jude Medical) Infinity directional, 1.5 mm spacing	n/a	n/a	n/a	n/a	17	n/a	Co-careldopa: 25 mg/100 mg tablets; dose, one tablet 3 times/d	Oxford	L+R
+sub-MSA04	multiple system atrophy	54	M	1.5	Abbott (St. Jude Medical) Infinity directional, 1.5 mm spacing	n/a	n/a	n/a	n/a	27	n/a	Co-beneldopa: 25 mg/100 mg tablets; dose, two capsules 4 times/d; Rasagiline: 1 mg once/d; Amantadine: 100 mg twice/d	Oxford	L+R
+sub-PD01	Parkinson's disease	71	M	20	Medtronic 3387 (1.5 mm spacing)	37	19	10	5	n/a	1450	n/a	London	R
+sub-PD02	Parkinson's disease	55	M	25	Medtronic 3389 (0.5 mm spacing)	33	22	6	5	n/a	300	n/a	Oxford	L+R
+sub-PD03	Parkinson's disease	68	M	9	Medtronic 3389 (0.5 mm spacing)	40	26	11	8	n/a	1650	n/a	Oxford	L+R
+sub-PD04	Parkinson's disease	55	M	14	Medtronic 3389 (0.5 mm spacing)	35	24	7	6	n/a	1600	n/a	Oxford	L+R
+sub-PD05	Parkinson's disease	70	M	20	Medtronic 3389 (0.5 mm spacing)	35	22	6	5	n/a	900	n/a	Oxford	L+R
+sub-PD06	Parkinson's disease	76	M	16	Medtronic 3389 (0.5 mm spacing)	34	25	9	9	n/a	600	n/a	Oxford	L
+sub-PD07	Parkinson's disease	54	M	20	Medtronic 3389 (0.5 mm spacing)	53	19	6	5	n/a	800	n/a	Oxford	L+R

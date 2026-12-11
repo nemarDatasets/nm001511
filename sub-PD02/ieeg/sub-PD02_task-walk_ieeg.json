@@ -1,0 +1,37 @@
+{
+  "TaskName": "walk",
+  "TaskDescription": "Free walking at the preferred speed along an unobstructed path (~10 m), 10-30 times depending on speed and fatigue; trunk accelerometer on the upper thoracic spine (Description.txt; He et al. 2021).",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "Rereferencing": {
+      "Description": "bipolar channels computed by the authors (see channels.tsv); no other filtering is documented (50 Hz line noise present, ratio 14.37)"
+    }
+  },
+  "HardwareFilters": {
+    "AnalogLowPass": {
+      "CutoffHz": 4800,
+      "Description": "first-order low-pass, -3 dB at 4.8 kHz (TMSi Porti; He et al. 2021)"
+    },
+    "DigitalSinc3": {
+      "CutoffHz": 553,
+      "Description": "digital sinc3 filter in the amplifier (He et al. 2021)"
+    }
+  },
+  "Manufacturer": "TMS International",
+  "ManufacturersModelName": "Porti",
+  "iEEGReference": "monopolar LFP and EEG recorded against the amplifier common reference ('common reference rejection', He et al. 2021); bipolar channels computed by the authors",
+  "iEEGGround": "chest or wrist (He et al. 2021)",
+  "ElectrodeManufacturer": "Medtronic",
+  "ElectrodeManufacturersModelName": "3389 (0.5 mm spacing)",
+  "iEEGPlacementScheme": "pedunculopontine nucleus (PPN) DBS lead(s), externalised 3-7 days after implantation; placement confirmed by fusion of preoperative MRI and postoperative CT (He et al. 2021)",
+  "RecordingType": "continuous",
+  "RecordingDuration": 501.4131,
+  "DBSChannelCount": 14,
+  "EEGChannelCount": 5,
+  "MiscChannelCount": 7,
+  "TriggerChannelCount": 1,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "ElectricalStimulation": false
+}
