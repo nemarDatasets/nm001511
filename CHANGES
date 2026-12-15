@@ -1,2 +1,2 @@
-1.0.0 2026-12-11
+1.0.0 2026-12-15
   - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
