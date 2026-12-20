@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LFPs and EEGs from patients with Parkinson's disease or multiple system atrophy during gait",
-  "description": "Local field potentials from the pedunculopontine nucleus (PPN) with simultaneous scalp EEG, recorded from 7 patients with Parkinson's disease and 4 with multiple system atrophy a few days after PPN deep brain stimulation lead implantation. Recordings cover rest, stepping in place while seated or standing, and free walking, with force and accelerometer signals in some sessions. This BIDS derivative repackages the original release and supports analysis of gait-phase-related modulation of alpha and beta activity.",
-  "methods_description": "Signals were recorded with a TMSi Porti amplifier at 2048 Hz (monopolar LFPs and scalp EEG with the amplifier's common reference) while the DBS leads were externalised, after overnight withdrawal of dopaminergic medication. Protocols were rest sitting, rest standing, stepping in place guided by a walking cartoon and metronome, and free walking. Stepping force and trunk accelerometers were recorded simultaneously in some patients.",
+  "description": "Local field potentials from the pedunculopontine nucleus (PPN) with simultaneous scalp EEG, recorded in 7 patients with Parkinson's disease and 4 with multiple system atrophy a few days after DBS implantation, while the leads were externalised. Recordings cover rest sitting, rest standing, stepping in place while sitting or standing, and free walking, with some recordings also including stepping force and trunk accelerometer signals. The data were used to study gait-phase modulation of alpha and beta oscillations in the PPN, and are repackaged here as a BIDS derivative of the original Oxford release.",
+  "methods_description": "Signals were recorded with a TMSi Porti amplifier at 2048 Hz, with monopolar LFP and EEG channels sharing the amplifier's common reference. Patients were tested after overnight withdrawal of dopaminergic medication. Stepping was guided by a walking cartoon figure with a metronome. Force plates, accelerometers and trigger channels were recorded simultaneously where available.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -123,5 +123,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8fe91a8ee4315a712257eac508f6e56fd435588bec460ca3a1f20ac42564e0a7"
+  "source_hash": "5addabd3bef5f232270f044cfbeb35d9867c13b3832a66a795ca19ca99b712dd"
 }
