@@ -1,7 +1,6 @@
 {
-  "Description": "Clinical details from He et al. 2021 Table 1",
   "participant_id": {
-    "Description": "Release patient code (PD01-PD07, MSA01-MSA04), as in He et al. 2021 Table 1"
+    "Description": "Participant identifier (sub-PD01..sub-PD07, sub-MSA01..sub-MSA04) from He et al. (2021) Table 1"
   },
   "diagnosis": {
     "Description": "Diagnosis (release; Table 1). The MSA patients had been attributed to Parkinson's disease before the clinical MSA diagnosis."
