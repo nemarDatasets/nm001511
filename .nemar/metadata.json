@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "LFPs and EEGs from patients with Parkinson's disease or multiple system atrophy during gait",
+  "description": "Local field potentials from the pedunculopontine nucleus (PPN) with simultaneous scalp EEG, recorded from 7 patients with Parkinson's disease and 4 with multiple system atrophy a few days after PPN deep brain stimulation lead implantation. Recordings cover rest, stepping in place while seated or standing, and free walking, with force and accelerometer signals in some sessions. This BIDS derivative repackages the original release and supports analysis of gait-phase-related modulation of alpha and beta activity.",
+  "methods_description": "Signals were recorded with a TMSi Porti amplifier at 2048 Hz (monopolar LFPs and scalp EEG with the amplifier's common reference) while the DBS leads were externalised, after overnight withdrawal of dopaminergic medication. Protocols were rest sitting, rest standing, stepping in place guided by a walking cartoon and metronome, and free walking. Stepping force and trunk accelerometers were recorded simultaneously in some patients.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Shenghong He": {
       "orcid": "0000-0002-5269-1902",
@@ -33,6 +38,35 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "pedunculopontine nucleus"
+    },
+    {
+      "term": "gait"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Multiple System Atrophy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019578"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.60964/bndu-w6mx-gv64",
@@ -71,14 +105,11 @@
       "award_number": "MC_UU_00003/2"
     }
   ],
-  "title": "LFPs and EEGs from patients with Parkinson's disease or multiple system atrophy during gait",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "1.48 GB (53 files)"
   ],
@@ -89,38 +120,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Local field potentials (LFPs) from the pedunculopontine nucleus with simultaneous scalp EEG were recorded from 7 patients with Parkinson's disease and 4 with multiple system atrophy. Recordings were made a few days after PPN deep brain stimulation lead implantation, while the leads were externalised. Tasks included rest sitting, rest standing, stepping in place, and free walking. The data were analysed to show gait-phase-related modulation of PPN alpha and beta activity and PPN-cortical alpha coherence. This BIDS derivative repackages the original release with values unchanged.",
-  "methods_description": "Signals were recorded with a TMSi Porti amplifier at 2048 Hz (monopolar LFPs and EEG with the amplifier's common reference) after overnight withdrawal of dopaminergic medication. Protocols included rest sitting, rest standing, stepping in place guided by a cartoon walker with a metronome, and free walking. Stepping force and trunk accelerometer signals were recorded simultaneously in some patients.",
-  "keywords": [
-    {
-      "term": "local field potentials"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "pedunculopontine nucleus"
-    },
-    {
-      "term": "gait"
-    },
-    {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
-    },
-    {
-      "term": "Multiple System Atrophy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019578"
-    },
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    }
-  ],
-  "source_hash": "54056c231421bdf2c53c1508f70a11e2c777dee994a095b36911ad83f91d9439"
+  "source_hash": "8fe91a8ee4315a712257eac508f6e56fd435588bec460ca3a1f20ac42564e0a7"
 }
