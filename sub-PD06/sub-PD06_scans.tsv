@@ -1,3 +1,3 @@
-filename	acq_time	release_protocol	line50_suppressed	sourcedata_file
-ieeg/sub-PD06_task-restsitting_ieeg.vhdr	n/a	RestSitting	yes	sourcedata/bndu/RawData/PD06/PD06_restsitting.mat
-ieeg/sub-PD06_task-reststanding_ieeg.vhdr	n/a	RestStanding	yes	sourcedata/bndu/RawData/PD06/PD06_reststanding.mat
+filename	acq_time	release_protocol	line50_suppressed
+ieeg/sub-PD06_task-restsitting_ieeg.vhdr	n/a	RestSitting	yes
+ieeg/sub-PD06_task-reststanding_ieeg.vhdr	n/a	RestStanding	yes

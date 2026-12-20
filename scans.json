@@ -13,10 +13,7 @@
       "no": "50 Hz line noise present"
     }
   },
-  "sourcedata_file": {
-    "Description": "renamed original release file of this recording (float64, header date day set to 01)"
-  },
   "scale_note": {
-    "Description": "fix-20261019: 'x10_export_scale_units_na' marks sub-MSA03 task-restsitting, whose DBS/EEG values are about 10x those of the patient's other run (export scale; units left n/a); n/a otherwise. See README."
+    "Description": "'x10_export_scale_units_na' marks sub-MSA03 task-restsitting, whose DBS/EEG values are about 10x those of the patient's other run (export scale; units left n/a); n/a otherwise. See README."
   }
 }

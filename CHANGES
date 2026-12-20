@@ -1,2 +1,7 @@
-1.0.0 2026-12-15
-  - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
+1.0.1	2026-12-20
+	- Reconciled README units documentation to state one consistent rule matching *_channels.tsv (µV for DBS/EEG across 25 recordings; n/a for sub-MSA03_task-restsitting due to the x10 export scale and for MISC/TRIG channels).
+	- Removed sourcedata_file column from all *_scans.tsv files and scans.json because sourcedata/ is not included in this deposit.
+	- Added File Layout and derivatives/neuralreport documentation to README, replaced worker-tagged converter name in GeneratedBy/README, and wrote official CC-BY-SA-4.0 LICENSE text.
+
+1.0.0	2026-12-15
+	- Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.

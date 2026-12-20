@@ -46,8 +46,8 @@
       "Description": "TMSi Porti recordings at 2048 Hz exported to MATLAB with author-computed bipolar LFP/EEG channels; in 13 of 26 recordings the 50 Hz line is suppressed (undocumented filter)."
     },
     {
-      "Name": "b3w12_convert_ppn.py"
+      "Name": "NEMAR BIDS conversion pipeline"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
