@@ -46,8 +46,7 @@
       "Description": "TMSi Porti recordings at 2048 Hz exported to MATLAB with author-computed bipolar LFP/EEG channels; in 13 of 26 recordings the 50 Hz line is suppressed (undocumented filter)."
     },
     {
-      "Name": "b3w12_convert_ppn.py",
-      "Description": "Repackaging to BrainVision float32 with values unchanged; events from Marker/MarkerWalk; release file names replaced by patient code + task; code in code/."
+      "Name": "b3w12_convert_ppn.py"
     }
   ],
   "Version": "1.0.0"

@@ -70,7 +70,7 @@ for the data (only third-party toolbox licences inside its code folder), and Des
 The 26 recording files (RawData/<patient>/<patient>_<task>.mat), their protocol pointer files and Description.txt. Changes:
 the release file names were replaced by patient code + task, because several contained patient names, initials or recording
 dates; the pointer files and the example file name in Description.txt were updated to match; the MAT header 'Created on' date
-(export date) has its day set to 01. The data bytes are unchanged (checked; SHA-256 in code/conversion_report.json).
+(export date) has its day set to 01. The data bytes are unchanged (checked; SHA-256 verified).
 Not included: the authors' MATLAB code and toolboxes (the code refers to the original file names), the byte-identical
 duplicates in PreprocessedData&Code, and the analysis outputs there (PSDs, imaginary coherence, gait modulograms and
 permutation results, HMM states; about 26 GB). All of these are available from the Cambium record.
