@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LFPs and EEGs from patients with Parkinson's disease or multiple system atrophy during gait",
-  "description": "Local field potentials from the pedunculopontine nucleus (PPN) with simultaneous scalp EEG, recorded in 7 patients with Parkinson's disease and 4 with multiple system atrophy a few days after DBS implantation, while the leads were externalised. The 26 recordings cover resting, stepping in place, and free walking tasks, with stepping force and trunk accelerometer signals in some patients. The dataset supports study of gait-phase-related modulation of alpha and beta oscillations in the PPN.",
-  "methods_description": "Signals were recorded with a TMSi Porti amplifier at 2048 Hz (monopolar LFPs and scalp EEG, common reference) after overnight withdrawal of dopaminergic medication. Tasks were rest sitting, rest standing, stepping in place while seated or standing guided by a cartoon walking man with a metronome, and free walking. Force plates and accelerometers were recorded simultaneously.",
+  "description": "Local field potentials from the pedunculopontine nucleus (PPN) recorded simultaneously with scalp EEG in 11 patients, 7 with Parkinson's disease and 4 with multiple system atrophy. Recordings were made a few days after deep brain stimulation lead implantation, while the leads were externalised. Tasks were resting while sitting and standing, stepping in place, and free walking. The dataset has 26 continuous recordings at 2048 Hz, about 1.93 hours in total, and supports study of gait-phase-related alpha and beta oscillations.",
+  "methods_description": "Signals were recorded with a TMSi Porti amplifier at 2048 Hz. Monopolar PPN LFPs and scalp EEG were acquired against the amplifier's common reference. Patients were off dopaminergic medication overnight. Protocols were resting, stepping in place guided by a cartoon walking figure and metronome, and free walking. Stepping force and trunk accelerometer signals were recorded simultaneously in some patients.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,18 +40,6 @@
   },
   "keywords": [
     {
-      "term": "local field potential"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "pedunculopontine nucleus"
-    },
-    {
-      "term": "gait"
-    },
-    {
       "term": "Parkinson Disease",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
@@ -65,6 +53,23 @@
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "pedunculopontine nucleus"
+    },
+    {
+      "term": "gait"
+    },
+    {
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -123,5 +128,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "edb69ba63e88810cb5c1fa2eaf9b0aae8af8c1d7ad8730723e6e43f96ccbe433"
+  "source_hash": "8b9de99235fa8791e5a892fd65bf2e9e7aa182a6c5619e31a24133f8f6dce395"
 }
