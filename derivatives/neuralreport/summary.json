@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-11T22:59:31+00:00",
-  "dataset_id": "nm000447",
+  "dataset_id": "nm001511",
   "dataset_title": "LFPs and EEGs from patients with Parkinson's disease or multiple system atrophy during gait",
   "modality": "ieeg",
   "wrapper_class": "NemarBidsIeeg",

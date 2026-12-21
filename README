@@ -46,4 +46,4 @@ Converted from the 26 upstream MATLAB files in the Oxford Cambium release (`doi:
 
 - `sub-MSA01/`..`sub-MSA04/` and `sub-PD01/`..`sub-PD07/`: per-participant directories containing `*_scans.tsv` and `ieeg/` subdirectories with BrainVision recordings (`*_ieeg.vhdr`, `.vmrk`, `.eeg`), `*_ieeg.json`, `*_channels.tsv`, `*_electrodes.tsv`, `*_coordsystem.json`, and (where applicable) `*_events.tsv`.
 - Root metadata: `dataset_description.json`, `participants.tsv`, `participants.json`, `scans.json`, `CHANGES`, `LICENSE`, and `README`.
-- `derivatives/neuralreport/`: automated quality-control summary (`report.html` and `summary.json`) generated for the 26 iEEG recordings.
+- `derivatives/neuralreport/`: 4-file automated quality-control summary (`README.md`, `dataset_description.json`, `report.html`, and `summary.json`) generated for the 26 iEEG recordings.

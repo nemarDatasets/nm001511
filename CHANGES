@@ -1,3 +1,6 @@
+1.0.3	2026-12-21
+	- Corrected dataset_id in derivatives/neuralreport/summary.json from nm000447 to nm001511 and listed all 4 neuralreport files in README File Layout.
+
 1.0.2	2026-12-20
 	- Removed stray top-level Description key from participants.json so all keys match participants.tsv columns.
 
